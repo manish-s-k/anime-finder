@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f14;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #171722;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #aaa;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.search-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#searchInput {
+    width: 500px;
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+#searchBtn {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#searchBtn:hover {
+    opacity: 0.8;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.anime-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.anime-card {
+    background: #191923;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.anime-card:hover {
+    transform: translateY(-5px);
+}
+
+.anime-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.anime-info {
+    padding: 15px;
+}
+
+.anime-info h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.anime-info p {
+    color: #aaa;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+#status {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #aaa;
+}
+
+@media (max-width: 600px) {
+
+    .search-section {
+        flex-direction: column;
+    }
+
+    #searchInput {
+        width: 100%;
+    }
+
+    #searchBtn {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+}
+/* =========================
+   Anime Details Modal
+========================= */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    overflow-y: auto;
+    padding: 40px 20px;
+}
+
+.modal-content {
+    position: relative;
+    max-width: 900px;
+    margin: auto;
+    background: #191923;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+
+    background: transparent;
+    border: none;
+
+    color: white;
+    font-size: 35px;
+
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    opacity: 0.7;
+}
+
+.details-container {
+    display: flex;
+    gap: 30px;
+}
+
+.details-container img {
+    width: 250px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.details-info {
+    flex: 1;
+}
+
+.details-info h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.japanese-title {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.details-info p {
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.synopsis {
+    margin-top: 20px;
+    color: #ccc;
+}
+
+.trailer-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+
+    background: white;
+    color: black;
+
+    text-decoration: none;
+    border-radius: 8px;
+
+    font-weight: bold;
+}
+
+.trailer-btn:hover {
+    opacity: 0.8;
+}
+
+@media (max-width: 700px) {
+
+    .details-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .details-container img {
+        width: 200px;
+        height: 290px;
+    }
+
+    .details-info {
+        width: 100%;
+    }
+}
+.details-btn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+
+    border: none;
+    border-radius: 7px;
+
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.details-btn:hover {
+    opacity: 0.8;
+}
